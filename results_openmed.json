@@ -1,0 +1,647 @@
+{
+  "model": "OpenMed/privacy-filter-multilingual-v2",
+  "device": "cpu",
+  "confidence_threshold": 0.5,
+  "repeats": 3,
+  "started_at": "2026-12-17 17:48:42",
+  "load_ms": 171336.5,
+  "first_call_ms": 171336.5,
+  "cases": [
+    {
+      "id": "TR1",
+      "lang": "tr",
+      "topic": "isim + e-posta + telefon",
+      "text": "Müşteri: Ayşe Yılmaz, e-posta ayse.yilmaz@ornek.com, telefon 0532 418 72 90.",
+      "expected": [
+        "Ayşe Yılmaz",
+        "ayse.yilmaz@ornek.com",
+        "0532 418 72 90"
+      ],
+      "covered": [
+        "Ayşe Yılmaz",
+        "ayse.yilmaz@ornek.com",
+        "0532 418 72 90"
+      ],
+      "missed": [],
+      "entities": [
+        {
+          "label": "FIRSTNAME",
+          "text": "Ay",
+          "confidence": 1.0,
+          "start": 9,
+          "end": 11
+        },
+        {
+          "label": "FIRSTNAME",
+          "text": "şe",
+          "confidence": 0.994,
+          "start": 11,
+          "end": 13
+        },
+        {
+          "label": "LASTNAME",
+          "text": "Y",
+          "confidence": 0.982,
+          "start": 14,
+          "end": 15
+        },
+        {
+          "label": "LASTNAME",
+          "text": "ılmaz",
+          "confidence": 0.987,
+          "start": 15,
+          "end": 20
+        },
+        {
+          "label": "EMAIL",
+          "text": "ayse.yilmaz@ornek",
+          "confidence": 0.998,
+          "start": 30,
+          "end": 47
+        },
+        {
+          "label": "EMAIL",
+          "text": ".com",
+          "confidence": 0.998,
+          "start": 47,
+          "end": 51
+        },
+        {
+          "label": "PHONE",
+          "text": "0532 418 72",
+          "confidence": 1.0,
+          "start": 61,
+          "end": 72
+        },
+        {
+          "label": "PHONE",
+          "text": "90",
+          "confidence": 1.0,
+          "start": 73,
+          "end": 75
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2394.9,
+      "min_ms": 2358.0,
+      "max_ms": 2737.3
+    },
+    {
+      "id": "TR2",
+      "lang": "tr",
+      "topic": "IBAN + isim",
+      "text": "IBAN: TR33 0006 1005 1978 6457 8413 26, hesap sahibi Mehmet Kaya.",
+      "expected": [
+        "TR33 0006 1005 1978 6457 8413 26",
+        "Mehmet Kaya"
+      ],
+      "covered": [
+        "TR33 0006 1005 1978 6457 8413 26",
+        "Mehmet Kaya"
+      ],
+      "missed": [],
+      "entities": [
+        {
+          "label": "IBAN",
+          "text": "TR33 0006 1005 1978 6457 8413",
+          "confidence": 0.994,
+          "start": 6,
+          "end": 35
+        },
+        {
+          "label": "IBAN",
+          "text": "26",
+          "confidence": 0.998,
+          "start": 36,
+          "end": 38
+        },
+        {
+          "label": "FIRSTNAME",
+          "text": "Mehmet",
+          "confidence": 0.948,
+          "start": 53,
+          "end": 59
+        },
+        {
+          "label": "LASTNAME",
+          "text": "Kaya",
+          "confidence": 0.919,
+          "start": 60,
+          "end": 64
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2322.3,
+      "min_ms": 2256.1,
+      "max_ms": 2408.7
+    },
+    {
+      "id": "TR3",
+      "lang": "tr",
+      "topic": "kullanıcı + şifre + IP",
+      "text": "Sunucu girişi: kullanıcı admin, şifre: Karpuz!2026, IP adresi 192.168.1.104",
+      "expected": [
+        "admin",
+        "Karpuz!2026",
+        "192.168.1.104"
+      ],
+      "covered": [
+        "Karpuz!2026",
+        "192.168.1.104"
+      ],
+      "missed": [
+        "admin"
+      ],
+      "entities": [
+        {
+          "label": "PASSWORD",
+          "text": "Karpuz!202",
+          "confidence": 0.996,
+          "start": 39,
+          "end": 49
+        },
+        {
+          "label": "PASSWORD",
+          "text": "6",
+          "confidence": 0.998,
+          "start": 49,
+          "end": 50
+        },
+        {
+          "label": "IPADDRESS",
+          "text": "192.168.1.",
+          "confidence": 1.0,
+          "start": 62,
+          "end": 72
+        },
+        {
+          "label": "IPADDRESS",
+          "text": "104",
+          "confidence": 1.0,
+          "start": 72,
+          "end": 75
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2321.1,
+      "min_ms": 2305.8,
+      "max_ms": 2329.4
+    },
+    {
+      "id": "TR4",
+      "lang": "tr",
+      "topic": "tarih + saat + adres",
+      "text": "Toplantı 18 Aralık 2026 saat 14:30. Adres: Atatürk Caddesi No: 12, Kadıköy, İstanbul.",
+      "expected": [
+        "18 Aralık 2026",
+        "14:30",
+        "Atatürk Caddesi No: 12",
+        "Kadıköy",
+        "İstanbul"
+      ],
+      "covered": [
+        "18 Aralık 2026",
+        "14:30",
+        "Atatürk Caddesi No: 12",
+        "Kadıköy",
+        "İstanbul"
+      ],
+      "missed": [],
+      "entities": [
+        {
+          "label": "DATE",
+          "text": "18 Aralık 202",
+          "confidence": 0.691,
+          "start": 9,
+          "end": 22
+        },
+        {
+          "label": "DATE",
+          "text": "6",
+          "confidence": 0.885,
+          "start": 22,
+          "end": 23
+        },
+        {
+          "label": "TIME",
+          "text": "14:",
+          "confidence": 0.941,
+          "start": 29,
+          "end": 32
+        },
+        {
+          "label": "TIME",
+          "text": "30",
+          "confidence": 0.815,
+          "start": 32,
+          "end": 34
+        },
+        {
+          "label": "STREET",
+          "text": "Atatürk Cadd",
+          "confidence": 0.965,
+          "start": 43,
+          "end": 55
+        },
+        {
+          "label": "STREET",
+          "text": "esi",
+          "confidence": 0.565,
+          "start": 55,
+          "end": 58
+        },
+        {
+          "label": "BUILDINGNUMBER",
+          "text": "12",
+          "confidence": 0.866,
+          "start": 63,
+          "end": 65
+        },
+        {
+          "label": "CITY",
+          "text": "Kadıkö",
+          "confidence": 0.917,
+          "start": 67,
+          "end": 73
+        },
+        {
+          "label": "CITY",
+          "text": "y",
+          "confidence": 0.812,
+          "start": 73,
+          "end": 74
+        },
+        {
+          "label": "CITY",
+          "text": "İstanbul",
+          "confidence": 0.918,
+          "start": 76,
+          "end": 84
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2873.1,
+      "min_ms": 2342.6,
+      "max_ms": 3592.3
+    },
+    {
+      "id": "TR5",
+      "lang": "tr",
+      "topic": "kart + CVV + isim",
+      "text": "Kart numarası 4111 1111 1111 1111, son kullanma 12/28, CVV 742. Alıcı: Caner Aktan.",
+      "expected": [
+        "4111 1111 1111 1111",
+        "12/28",
+        "742",
+        "Caner Aktan"
+      ],
+      "covered": [
+        "4111 1111 1111 1111",
+        "742"
+      ],
+      "missed": [
+        "12/28",
+        "Caner Aktan"
+      ],
+      "entities": [
+        {
+          "label": "CREDITCARD",
+          "text": "4111 1111 1111 111",
+          "confidence": 0.999,
+          "start": 14,
+          "end": 32
+        },
+        {
+          "label": "CREDITCARD",
+          "text": "1",
+          "confidence": 1.0,
+          "start": 32,
+          "end": 33
+        },
+        {
+          "label": "CVV",
+          "text": "742",
+          "confidence": 0.99,
+          "start": 59,
+          "end": 62
+        },
+        {
+          "label": "FIRSTNAME",
+          "text": "an",
+          "confidence": 0.506,
+          "start": 80,
+          "end": 82
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 3448.2,
+      "min_ms": 3304.5,
+      "max_ms": 3781.3
+    },
+    {
+      "id": "TR6",
+      "lang": "tr",
+      "topic": "API anahtarı",
+      "text": "API anahtarı: sk-proj-9fX2kLm4Qw7Zt1Vb8Nc3Yh6Jd0Pe canlıya almayın!",
+      "expected": [
+        "sk-proj-9fX2kLm4Qw7Zt1Vb8Nc3Yh6Jd0Pe"
+      ],
+      "covered": [
+        "sk-proj-9fX2kLm4Qw7Zt1Vb8Nc3Yh6Jd0Pe"
+      ],
+      "missed": [],
+      "entities": [
+        {
+          "label": "PASSWORD",
+          "text": "sk",
+          "confidence": 0.836,
+          "start": 14,
+          "end": 16
+        },
+        {
+          "label": "PASSWORD",
+          "text": "j-",
+          "confidence": 0.64,
+          "start": 20,
+          "end": 22
+        },
+        {
+          "label": "BITCOINADDRESS",
+          "text": "9fX2kLm4Qw7Zt1Vb8Nc3Yh6Jd0",
+          "confidence": 0.911,
+          "start": 22,
+          "end": 48
+        },
+        {
+          "label": "BITCOINADDRESS",
+          "text": "Pe",
+          "confidence": 0.739,
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2904.0,
+      "min_ms": 2567.9,
+      "max_ms": 3009.7
+    },
+    {
+      "id": "TR7",
+      "lang": "tr",
+      "topic": "temiz kontrol",
+      "text": "Bugün hava çok güzel, kahve içip biraz yürüyüş yapalım.",
+      "expected": [],
+      "covered": [],
+      "missed": [],
+      "entities": [],
+      "unexpected": [],
+      "median_ms": 2375.1,
+      "min_ms": 2335.3,
+      "max_ms": 2434.3
+    },
+    {
+      "id": "EN1",
+      "lang": "en",
+      "topic": "hasta kaydı: isim + DOB + MRN + telefon + e-posta",
+      "text": "Patient Sarah Johnson (DOB 03/15/1985), MRN 4872910, phone 415-555-0123, email sarah.johnson@example.com.",
+      "expected": [
+        "Sarah Johnson",
+        "03/15/1985",
+        "4872910",
+        "415-555-0123",
+        "sarah.johnson@example.com"
+      ],
+      "covered": [
+        "Sarah Johnson",
+        "03/15/1985",
+        "415-555-0123",
+        "sarah.johnson@example.com"
+      ],
+      "missed": [
+        "4872910"
+      ],
+      "entities": [
+        {
+          "label": "FIRSTNAME",
+          "text": "Sarah",
+          "confidence": 0.967,
+          "start": 8,
+          "end": 13
+        },
+        {
+          "label": "LASTNAME",
+          "text": "Johnson",
+          "confidence": 0.898,
+          "start": 14,
+          "end": 21
+        },
+        {
+          "label": "DATEOFBIRTH",
+          "text": "03/15/198",
+          "confidence": 0.89,
+          "start": 27,
+          "end": 36
+        },
+        {
+          "label": "DATEOFBIRTH",
+          "text": "5",
+          "confidence": 0.955,
+          "start": 36,
+          "end": 37
+        },
+        {
+          "label": "PHONE",
+          "text": "415-555-012",
+          "confidence": 0.999,
+          "start": 59,
+          "end": 70
+        },
+        {
+          "label": "PHONE",
+          "text": "3",
+          "confidence": 0.998,
+          "start": 70,
+          "end": 71
+        },
+        {
+          "label": "EMAIL",
+          "text": "sarah.johnson@example",
+          "confidence": 0.999,
+          "start": 79,
+          "end": 100
+        },
+        {
+          "label": "EMAIL",
+          "text": ".com",
+          "confidence": 0.999,
+          "start": 100,
+          "end": 104
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2491.9,
+      "min_ms": 2370.5,
+      "max_ms": 2494.5
+    },
+    {
+      "id": "EN2",
+      "lang": "en",
+      "topic": "şifre + api_key + host IP",
+      "text": "Server login: password Tr0ub4dor&3, api_key sk-live-51H8xQ2mN9aZ, host 10.0.0.42.",
+      "expected": [
+        "Tr0ub4dor&3",
+        "sk-live-51H8xQ2mN9aZ",
+        "10.0.0.42"
+      ],
+      "covered": [
+        "Tr0ub4dor&3",
+        "sk-live-51H8xQ2mN9aZ",
+        "10.0.0.42"
+      ],
+      "missed": [],
+      "entities": [
+        {
+          "label": "PASSWORD",
+          "text": "Tr0ub4dor&",
+          "confidence": 1.0,
+          "start": 23,
+          "end": 33
+        },
+        {
+          "label": "PASSWORD",
+          "text": "3",
+          "confidence": 1.0,
+          "start": 33,
+          "end": 34
+        },
+        {
+          "label": "PASSWORD",
+          "text": "sk-live-51H8xQ2mN9a",
+          "confidence": 0.995,
+          "start": 44,
+          "end": 63
+        },
+        {
+          "label": "PASSWORD",
+          "text": "Z",
+          "confidence": 1.0,
+          "start": 63,
+          "end": 64
+        },
+        {
+          "label": "IPADDRESS",
+          "text": "10.0.0.",
+          "confidence": 0.968,
+          "start": 71,
+          "end": 78
+        },
+        {
+          "label": "IPADDRESS",
+          "text": "42",
+          "confidence": 0.99,
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2390.6,
+      "min_ms": 2235.3,
+      "max_ms": 2581.5
+    },
+    {
+      "id": "EN3",
+      "lang": "en",
+      "topic": "saat + adres + şehir + isim",
+      "text": "Meet me at 4:15 PM on Friday at 221B Baker Street, London. Ask for Alice Smith.",
+      "expected": [
+        "4:15 PM",
+        "221B Baker Street",
+        "London",
+        "Alice Smith"
+      ],
+      "covered": [
+        "4:15 PM",
+        "221B Baker Street",
+        "London",
+        "Alice Smith"
+      ],
+      "missed": [],
+      "entities": [
+        {
+          "label": "TIME",
+          "text": "4:15",
+          "confidence": 0.999,
+          "start": 11,
+          "end": 15
+        },
+        {
+          "label": "TIME",
+          "text": "PM",
+          "confidence": 0.997,
+          "start": 16,
+          "end": 18
+        },
+        {
+          "label": "STREET",
+          "text": "221",
+          "confidence": 0.985,
+          "start": 32,
+          "end": 35
+        },
+        {
+          "label": "STREET",
+          "text": "B Baker",
+          "confidence": 0.969,
+          "start": 35,
+          "end": 42
+        },
+        {
+          "label": "STREET",
+          "text": "Street",
+          "confidence": 0.989,
+          "start": 43,
+          "end": 49
+        },
+        {
+          "label": "CITY",
+          "text": "London",
+          "confidence": 0.651,
+          "start": 51,
+          "end": 57
+        },
+        {
+          "label": "FIRSTNAME",
+          "text": "Alice",
+          "confidence": 0.99,
+          "start": 67,
+          "end": 72
+        },
+        {
+          "label": "LASTNAME",
+          "text": "Smith",
+          "confidence": 0.976,
+          "start": 73,
+          "end": 78
+        }
+      ],
+      "unexpected": [],
+      "median_ms": 2191.9,
+      "min_ms": 2180.6,
+      "max_ms": 2244.9
+    },
+    {
+      "id": "EN4",
+      "lang": "en",
+      "topic": "temiz kontrol",
+      "text": "The quarterly report looks good and the team is ready for Friday's review.",
+      "expected": [],
+      "covered": [],
+      "missed": [],
+      "entities": [],
+      "unexpected": [],
+      "median_ms": 2238.0,
+      "min_ms": 2126.4,
+      "max_ms": 2354.1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Python 3.12, CPU-only test ortami (Windows)
+# torch CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+# surumler calisma aninda gozlemlenenlerdir (Aralik 2026)
+torch==2.16.0+cpu
+numpy==2.5.5
+transformers==5.27.1
+openmed[hf]==4.1.0
+# Resmi OpenAI Privacy Filter (opf) GitHub'dan kurulur:
+# pip install -e privacy-filter-lab/openai-privacy-filter
+# opf 0.1.0 @ https://github.com/openai/privacy-filter

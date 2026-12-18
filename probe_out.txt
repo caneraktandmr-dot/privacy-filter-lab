@@ -1,0 +1,11 @@
+﻿warmup (shared loader): 36079 ms
+=== use_smart_merging = False
+[TR1] 4922 ms -> FIRSTNAME:'Ay'(1.00) | FIRSTNAME:'şe'(0.99) | LASTNAME:'Y'(0.98) | LASTNAME:'ılmaz'(0.99) | EMAIL:'ayse.yilmaz@ornek'(1.00) | EMAIL:'.com'(1.00) | PHONE:'0532 418 72'(1.00) | PHONE:'90'(1.00)
+[TR5] 4603 ms -> CREDITCARD:'4111 1111 1111 111'(1.00) | CREDITCARD:'1'(1.00) | CVV:'742'(0.99) | FIRSTNAME:'an'(0.51)
+[TR4] 4754 ms -> DATE:'18 Aralık 202'(0.69) | DATE:'6'(0.88) | TIME:'14:'(0.94) | TIME:'30'(0.81) | STREET:'Atatürk Cadd'(0.96) | STREET:'esi'(0.57) | BUILDINGNUMBER:'12'(0.87) | CITY:'Kadıkö'(0.92) | CITY:'y'(0.81) | CITY:'İstanbul'(0.92)
+[EN1] 4643 ms -> FIRSTNAME:'Sarah'(0.97) | LASTNAME:'Johnson'(0.90) | DATEOFBIRTH:'03/15/198'(0.89) | DATEOFBIRTH:'5'(0.95) | PHONE:'415-555-012'(1.00) | PHONE:'3'(1.00) | EMAIL:'sarah.johnson@example'(1.00) | EMAIL:'.com'(1.00)
+=== use_smart_merging = True
+[TR1] 4527 ms -> FIRSTNAME:'Ay'(1.00) | FIRSTNAME:'şe'(0.99) | LASTNAME:'Y'(0.98) | LASTNAME:'ılmaz'(0.99) | EMAIL:'ayse.yilmaz@ornek'(1.00) | EMAIL:'.com'(1.00) | PHONE:'0532 418 72'(1.00) | PHONE:'90'(1.00)
+[TR5] 4553 ms -> CREDITCARD:'4111 1111 1111 111'(1.00) | CREDITCARD:'1'(1.00) | CVV:'742'(0.99) | FIRSTNAME:'an'(0.51)
+[TR4] 4783 ms -> DATE:'18 Aralık 202'(0.69) | DATE:'6'(0.88) | TIME:'14:'(0.94) | TIME:'30'(0.81) | STREET:'Atatürk Cadd'(0.96) | STREET:'esi'(0.57) | BUILDINGNUMBER:'12'(0.87) | CITY:'Kadıkö'(0.92) | CITY:'y'(0.81) | CITY:'İstanbul'(0.92)
+[EN1] 4740 ms -> FIRSTNAME:'Sarah'(0.97) | LASTNAME:'Johnson'(0.90) | DATEOFBIRTH:'03/15/198'(0.89) | DATEOFBIRTH:'5'(0.95) | PHONE:'415-555-012'(1.00) | PHONE:'3'(1.00) | EMAIL:'sarah.johnson@example'(1.00) | EMAIL:'.com'(1.00)

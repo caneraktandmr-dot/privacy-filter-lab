@@ -1,0 +1,12 @@
+# Python virtual environment, model caches and cloned upstream source
+.venv/
+hf-cache/
+opf-checkpoint/
+openai-privacy-filter/
+__pycache__/
+*.pyc
+
+# raw run logs (results are in results_*.json and probe_out.txt)
+opf_out.txt
+*_stderr.log
+*.log
